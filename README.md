@@ -1,16 +1,71 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**kyoung-happy/kyoung-happy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 안녕하세요, 현장의 목소리를 듣고 행동하는 기획자 **한경희**입니다. 👋
 
-Here are some ideas to get you started:
+**QPS (의료 질 향상 및 환자안전) 담당자 · 간호 · 교육 · AI 활용 기획**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*"Listen. Design. Apply. 역할은 달라도, 일의 시작은 경청입니다."*
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0-0078D4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://vibe-hrd-seoyujin.largecanopy4.chatgpt.site/#addie)
+
+</div>
+
+---
+
+## 🙋‍♀️ About Me
+
+환자 안전을 위한 \*\*환자 확인 절차 개선(QI)\*\*부터 **코로나19 재택치료 TF팀 활동**, **의료분쟁 조사관** 업무까지 다양한 의료 현장을 경험했습니다.\
+현장의 소리를 먼저 듣고, 문제를 구조화하여 실질적인 해결책을 기획·실행하는 데 강점이 있습니다.\
+최근에는 \*\*HRD(교육설계·ADDIE)\*\*와 **AI 자동화 및 바이브코딩**을 학습하며 데이터와 기술을 접목한 업무 효율화를 탐구하고 있습니다.
+
+---
+
+## 🏥 Career & Experience
+
+* **한국의료분쟁조정중재원 조사관**
+  * 의료기록 검토, 쟁점 정리 및 당사자 간 공감·중립적 소통 (약 400건 담당)
+* **코로나19 재택치료 TF팀 담당자**
+  * 비대면 진료 운영, 대규모 환자 모니터링 및 보건소 긴급 연계 (누적 관리인원 30,000명)
+* **종합병원 외래 간호사 및 QI 담당자**
+  * 외래 간호, 환자안전 지표 관리 및 업무 절차 개선
+* **대학병원 중환자실 간호사**
+  * 내·외과 중환자실 환자 간호
+
+---
+
+## 🚀 Key Projects
+
+| 프로젝트명 | 주요 내용 | 핵심 성과 |
+| :--- | :--- | :--- |
+| **중소형 요양병원 의료분쟁 예방·대응 토탈솔루션 (MediSafe)** | 2027년 의료사고 설명의무 시행 대비, 온라인 예방교육부터 전문가 상담·자문 연계를 통합한 B2B 구독형 플랫폼 기획 | **모두의 창업 1기 입상** 및 사업화 검증 완료 |
+| **동명이인 환자 혼동 예방 시스템** | 오인 등록 원인 분석, 동명이인 알림 및 추가 정보 교차 확인 절차 도입 | 안전 지표 **93% → 98%** (평가 기준 달성) |
+| **외래 발사르탄 혈압약 회수 대응** | 약제·원무·전산·심사 4개 부서 협업 및 선제적 무상 재처방 절차 마련 | 약 **180명** 신속 무상 재처방 지원 |
+| **코로나19 재택치료 환자 관리** | 비대면 상태 점검, 변경 지침 안내 및 위급 환자 보건소 직통 연계 | 누적 **30,000명** 관리 및 응급 대응 운영 |
+| **의료분쟁 조사** | 임상·상담 경험 기반 의료기록 검토, 전문가 자문 연계 및 쟁점 정리 | 약 **400건** 사건 담당 및 객관적 사실 확인 |
+
+---
+
+## 🎓 Education & Certifications
+
+* **학력**: 간호학과 / 교육학과
+* **자격**: 간호사 면허 · 보건교사 자격 · 평생교육사 자격
+
+---
+
+## 💡 Interests & Learning
+
+현재 포트폴리오를 통해 아래 분야의 학습 기록과 실습 결과물을 꾸준히 아카이빙하고 있습니다.
+
+* **QPS / QI**: 의료 질 향상, 환자안전 지표 관리, 프로세스 개선
+* **HRD & ADDIE**: 교육 요구 분석, 설계, 개발, 실행, 평가 대시보드 구축
+* **AI & Vibe Coding**: 프롬프트·컨텍스트·하네스·루프·그래프 기반 작업 설계, 데이터 관리 및 분석, 자동화 웹앱 제작
+
+---
+
+<div align="center">
+
+### 🔗 Links
+
+[🌐 포트폴리오 & ADDIE 대시보드 보기](https://vibe-hrd-seoyujin.largecanopy4.chatgpt.site/#addie)
+
+</div>
